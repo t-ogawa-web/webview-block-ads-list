@@ -1,15 +1,7 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-29",
+  "version": 2,
+  "updated_at": "2026-12-31",
   "domains": [
-    "doubleclick.net",
-    "googlesyndication.com",
-    "googleadservices.com",
-    "googletagservices.com",
-    "adservice.google.com",
-    "adservice.google.co.jp",
-    "google-analytics.com",
-    "imasdk.googleapis.com",
     "i-mobile.co.jp",
     "nend.net",
     "microad.jp",
